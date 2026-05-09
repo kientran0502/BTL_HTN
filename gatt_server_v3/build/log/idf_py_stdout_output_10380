@@ -1,0 +1,2004 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5\tools/idf_monitor.py -p COM10 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Espressif\frameworks\esp-idf-v5.5\projects\gatt_server_v3\build\gatt_server_demos.elf C:\Espressif\frameworks\esp-idf-v5.5\projects\gatt_server_v3\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5\tools\idf.py'
+e�"%=5
+[0;32mI (41) bo�ets Jul 29 2019 12:21:46[0m
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1db24h (121636) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002db4c vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (130) esp_image: segment 2: paddr=0002db74 vaddr=3ffbdb60 size=024a4h (  9380) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=74d28h (478504) map[0m
+[0;32mI (305) esp_image: segment 4: paddr=000a4d50 vaddr=3ffc0004 size=02588h (  9608) load[0m
+[0;32mI (309) esp_image: segment 5: paddr=000a72e0 vaddr=40080000 size=17bd4h ( 97236) load[0m
+[0;32mI (358) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (358) boot: Disabling RNG early entropy source...[0m
+[0;32mI (369) cpu_start: Multicore app[0m
+[0;32mI (377) cpu_start: Pro cpu start user code[0m
+[0;32mI (377) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (377) app_init: Application information:[0m
+[0;32mI (377) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (382) app_init: App version:      v5.5-dirty[0m
+[0;32mI (386) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (391) app_init: ELF file SHA256:  4f8595837...[0m
+[0;32mI (396) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (400) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (404) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (408) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (412) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (418) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (423) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFC6CC8 len 00019338 (100 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (444) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 40097BD4 len 0000842C (33 KiB): IRAM[0m
+[0;32mI (456) spi_flash: detected chip: generic[0m
+[0;32mI (458) spi_flash: flash io: dio[0m
+[0;33mW (461) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (474) coexist: coex firmware version: 831ec70[0m
+[0;32mI (479) main_task: Started on CPU0[0m
+[0;32mI (489) main_task: Calling app_main()[0m
+[1;31mE (489) MAIN: START MAIN[0m
+[0;32mI (549) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (549) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (549) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (629) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (979) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (989) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (999) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (999) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (999) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (1009) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (1009) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (1019) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (1019) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (1029) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (1029) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (1039) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1039) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1039) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2979) WakeupLatency: Time = 1073492436 us[0m
+[0;32mI (2979) main_task: Returned from app_main()[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;33mW (5999) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (5999) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;33mW (7009) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (7009) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;33mW (8029) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (8029) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;32mI (8589) GATTS_DEMO: Connected, conn_id 0, remote 74:86:df:6a:d0:99[0m
+[0;32mI (8769) GATTS_DEMO: Connection params update, status 0, conn_int 6, latency 0, timeout 500[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (9039) RTT: RTT = 52685 us[0m
+[0;32mI (9039) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (9039) RTT: RTT = 52685 us[0m
+[0;32mI (9039) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+[0;32mI (9099) GATTS_DEMO: Connection params update, status 0, conn_int 30, latency 0, timeout 400[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (10059) RTT: RTT = 52685 us[0m
+[0;32mI (10059) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (10059) RTT: RTT = 52685 us[0m
+[0;32mI (10059) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (11059) RTT: RTT = 393251 us[0m
+[0;32mI (11059) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (11059) RTT: RTT = 52685 us[0m
+[0;32mI (11059) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (12079) RTT: RTT = 52685 us[0m
+[0;32mI (12079) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (12079) RTT: RTT = 52685 us[0m
+[0;32mI (12079) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (13079) RTT: RTT = 52685 us[0m
+[0;32mI (13079) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (13079) RTT: RTT = 52685 us[0m
+[0;32mI (13079) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (14099) RTT: RTT = 52685 us[0m
+[0;32mI (14099) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (14109) RTT: RTT = 52685 us[0m
+[0;32mI (14109) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (15099) RTT: RTT = 52685 us[0m
+[0;32mI (15099) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (15099) RTT: RTT = 52685 us[0m
+[0;32mI (15099) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (16119) RTT: RTT = 393252 us[0m
+[0;32mI (16119) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (16119) RTT: RTT = 52685 us[0m
+[0;32mI (16129) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (17119) RTT: RTT = 52685 us[0m
+[0;32mI (17119) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (17119) RTT: RTT = 52685 us[0m
+[0;32mI (17119) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (18139) RTT: RTT = 52685 us[0m
+[0;32mI (18139) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (18139) RTT: RTT = 52685 us[0m
+[0;32mI (18139) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (19139) RTT: RTT = 52685 us[0m
+[0;32mI (19139) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (19139) RTT: RTT = 52685 us[0m
+[0;32mI (19139) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (20159) RTT: RTT = 52685 us[0m
+[0;32mI (20159) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (20159) RTT: RTT = 52685 us[0m
+[0;32mI (20159) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (21159) RTT: RTT = 52685 us[0m
+[0;32mI (21159) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (21159) RTT: RTT = 52685 us[0m
+[0;32mI (21159) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (22179) RTT: RTT = 52685 us[0m
+[0;32mI (22179) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (22179) RTT: RTT = 52685 us[0m
+[0;32mI (22179) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (23179) RTT: RTT = 52685 us[0m
+[0;32mI (23179) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (23179) RTT: RTT = 52685 us[0m
+[0;32mI (23179) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (24199) RTT: RTT = 52685 us[0m
+[0;32mI (24199) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (24199) RTT: RTT = 52685 us[0m
+[0;32mI (24199) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (25199) RTT: RTT = 52685 us[0m
+[0;32mI (25199) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (25199) RTT: RTT = 52685 us[0m
+[0;32mI (25199) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (26219) RTT: RTT = 52685 us[0m
+[0;32mI (26219) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (26219) RTT: RTT = 52685 us[0m
+[0;32mI (26219) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (27219) RTT: RTT = 52685 us[0m
+[0;32mI (27219) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (27219) RTT: RTT = 52685 us[0m
+[0;32mI (27219) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (28239) RTT: RTT = 52685 us[0m
+[0;32mI (28239) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (28239) RTT: RTT = 52685 us[0m
+[0;32mI (28239) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (29239) RTT: RTT = 52685 us[0m
+[0;32mI (29239) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (29239) RTT: RTT = 52685 us[0m
+[0;32mI (29239) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (30259) RTT: RTT = 52685 us[0m
+[0;32mI (30259) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (30259) RTT: RTT = 52685 us[0m
+[0;32mI (30259) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (31259) RTT: RTT = 52685 us[0m
+[0;32mI (31259) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (31259) RTT: RTT = 52685 us[0m
+[0;32mI (31259) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (32279) RTT: RTT = 52685 us[0m
+[0;32mI (32279) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (32279) RTT: RTT = 52685 us[0m
+[0;32mI (32279) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (33279) RTT: RTT = 393251 us[0m
+[0;32mI (33279) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (33279) RTT: RTT = 52685 us[0m
+[0;32mI (33279) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (34299) RTT: RTT = 52685 us[0m
+[0;32mI (34299) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (34299) RTT: RTT = 52685 us[0m
+[0;32mI (34299) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (35299) RTT: RTT = 393251 us[0m
+[0;32mI (35299) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (35299) RTT: RTT = 52685 us[0m
+[0;32mI (35299) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (36319) RTT: RTT = 52685 us[0m
+[0;32mI (36319) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (36319) RTT: RTT = 52685 us[0m
+[0;32mI (36319) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (37319) RTT: RTT = 52685 us[0m
+[0;32mI (37319) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (37319) RTT: RTT = 52685 us[0m
+[0;32mI (37319) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (38339) RTT: RTT = 1 us[0m
+[0;32mI (38339) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (38339) RTT: RTT = 52685 us[0m
+[0;32mI (38349) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (39339) RTT: RTT = 52685 us[0m
+[0;32mI (39339) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (39339) RTT: RTT = 52685 us[0m
+[0;32mI (39339) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (40359) RTT: RTT = 52685 us[0m
+[0;32mI (40359) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (40359) RTT: RTT = 52685 us[0m
+[0;32mI (40369) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (41359) RTT: RTT = 52685 us[0m
+[0;32mI (41359) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (41359) RTT: RTT = 52685 us[0m
+[0;32mI (41359) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (42379) RTT: RTT = 52685 us[0m
+[0;32mI (42379) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (42379) RTT: RTT = 52685 us[0m
+[0;32mI (42389) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (43379) RTT: RTT = 52685 us[0m
+[0;32mI (43379) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (43379) RTT: RTT = 52685 us[0m
+[0;32mI (43379) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (44399) RTT: RTT = 52685 us[0m
+[0;32mI (44399) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (44399) RTT: RTT = 52685 us[0m
+[0;32mI (44409) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (45399) RTT: RTT = 52685 us[0m
+[0;32mI (45399) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (45399) RTT: RTT = 52685 us[0m
+[0;32mI (45399) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (46419) RTT: RTT = 52685 us[0m
+[0;32mI (46419) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (46419) RTT: RTT = 52685 us[0m
+[0;32mI (46419) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (47419) RTT: RTT = 52685 us[0m
+[0;32mI (47419) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (47419) RTT: RTT = 52685 us[0m
+[0;32mI (47419) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (48439) RTT: RTT = 52685 us[0m
+[0;32mI (48449) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (48449) RTT: RTT = 52685 us[0m
+[0;32mI (48449) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (49439) RTT: RTT = 52685 us[0m
+[0;32mI (49439) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (49439) RTT: RTT = 52685 us[0m
+[0;32mI (49439) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (50459) RTT: RTT = 52685 us[0m
+[0;32mI (50459) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (50459) RTT: RTT = 52685 us[0m
+[0;32mI (50459) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (51459) RTT: RTT = 52685 us[0m
+[0;32mI (51459) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (51459) RTT: RTT = 52685 us[0m
+[0;32mI (51459) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (52479) RTT: RTT = 52685 us[0m
+[0;32mI (52479) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (52479) RTT: RTT = 52685 us[0m
+[0;32mI (52479) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (53479) RTT: RTT = 52685 us[0m
+[0;32mI (53479) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (53479) RTT: RTT = 52685 us[0m
+[0;32mI (53479) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (54499) RTT: RTT = 52685 us[0m
+[0;32mI (54499) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (54509) RTT: RTT = 52685 us[0m
+[0;32mI (54509) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (55499) RTT: RTT = 393252 us[0m
+[0;32mI (55499) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (55499) RTT: RTT = 52685 us[0m
+[0;32mI (55499) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (56519) RTT: RTT = 1073440064 us[0m
+[0;32mI (56519) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (56519) RTT: RTT = 52685 us[0m
+[0;32mI (56529) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (57519) RTT: RTT = 52685 us[0m
+[0;32mI (57519) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (57519) RTT: RTT = 52685 us[0m
+[0;32mI (57519) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (58539) RTT: RTT = 52685 us[0m
+[0;32mI (58539) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (58539) RTT: RTT = 52685 us[0m
+[0;32mI (58539) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (59539) RTT: RTT = 52685 us[0m
+[0;32mI (59539) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (59539) RTT: RTT = 52685 us[0m
+[0;32mI (59539) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (60559) RTT: RTT = 52685 us[0m
+[0;32mI (60559) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (60569) RTT: RTT = 52685 us[0m
+[0;32mI (60569) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (61559) RTT: RTT = 52685 us[0m
+[0;32mI (61559) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (61559) RTT: RTT = 52685 us[0m
+[0;32mI (61559) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (62579) RTT: RTT = 1073460260 us[0m
+[0;32mI (62579) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (62579) RTT: RTT = 52685 us[0m
+[0;32mI (62589) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (63579) RTT: RTT = 52685 us[0m
+[0;32mI (63579) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (63579) RTT: RTT = 52685 us[0m
+[0;32mI (63579) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (64599) RTT: RTT = 52685 us[0m
+[0;32mI (64599) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (64599) RTT: RTT = 52685 us[0m
+[0;32mI (64599) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (65599) RTT: RTT = 52685 us[0m
+[0;32mI (65599) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (65599) RTT: RTT = 52685 us[0m
+[0;32mI (65599) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (66619) RTT: RTT = 52685 us[0m
+[0;32mI (66619) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (66619) RTT: RTT = 52685 us[0m
+[0;32mI (66619) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (67619) RTT: RTT = 52685 us[0m
+[0;32mI (67619) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (67619) RTT: RTT = 52685 us[0m
+[0;32mI (67619) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (68639) RTT: RTT = 52685 us[0m
+[0;32mI (68639) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (68639) RTT: RTT = 52685 us[0m
+[0;32mI (68639) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (69639) RTT: RTT = 52685 us[0m
+[0;32mI (69639) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (69639) RTT: RTT = 52685 us[0m
+[0;32mI (69639) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (70659) RTT: RTT = 52685 us[0m
+[0;32mI (70659) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (70659) RTT: RTT = 52685 us[0m
+[0;32mI (70659) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (71659) RTT: RTT = 52685 us[0m
+[0;32mI (71659) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (71659) RTT: RTT = 52685 us[0m
+[0;32mI (71659) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (72679) RTT: RTT = 52685 us[0m
+[0;32mI (72679) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (72679) RTT: RTT = 52685 us[0m
+[0;32mI (72679) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (73679) RTT: RTT = 52685 us[0m
+[0;32mI (73679) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (73679) RTT: RTT = 52685 us[0m
+[0;32mI (73679) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (74699) RTT: RTT = 52685 us[0m
+[0;32mI (74699) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (74699) RTT: RTT = 52685 us[0m
+[0;32mI (74699) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (75699) RTT: RTT = 52685 us[0m
+[0;32mI (75699) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (75699) RTT: RTT = 52685 us[0m
+[0;32mI (75699) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (76719) RTT: RTT = 52685 us[0m
+[0;32mI (76719) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (76719) RTT: RTT = 52685 us[0m
+[0;32mI (76719) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (77719) RTT: RTT = 393252 us[0m
+[0;32mI (77719) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (77719) RTT: RTT = 52685 us[0m
+[0;32mI (77719) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (78739) RTT: RTT = 52685 us[0m
+[0;32mI (78739) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (78739) RTT: RTT = 52685 us[0m
+[0;32mI (78749) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (79739) RTT: RTT = 52685 us[0m
+[0;32mI (79739) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (79739) RTT: RTT = 52685 us[0m
+[0;32mI (79739) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (80759) RTT: RTT = 52685 us[0m
+[0;32mI (80759) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (80759) RTT: RTT = 52685 us[0m
+[0;32mI (80759) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (81759) RTT: RTT = 52685 us[0m
+[0;32mI (81759) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (81759) RTT: RTT = 52685 us[0m
+[0;32mI (81759) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (82779) RTT: RTT = 393251 us[0m
+[0;32mI (82779) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (82779) RTT: RTT = 52685 us[0m
+[0;32mI (82779) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (83779) RTT: RTT = 52685 us[0m
+[0;32mI (83779) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (83779) RTT: RTT = 52685 us[0m
+[0;32mI (83779) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (84799) RTT: RTT = 52685 us[0m
+[0;32mI (84799) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (84799) RTT: RTT = 52685 us[0m
+[0;32mI (84809) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (85799) RTT: RTT = 52685 us[0m
+[0;32mI (85799) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (85799) RTT: RTT = 52685 us[0m
+[0;32mI (85799) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (86819) RTT: RTT = 52685 us[0m
+[0;32mI (86819) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (86819) RTT: RTT = 52685 us[0m
+[0;32mI (86829) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (87819) RTT: RTT = 52685 us[0m
+[0;32mI (87819) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (87819) RTT: RTT = 52685 us[0m
+[0;32mI (87819) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (88839) RTT: RTT = 52685 us[0m
+[0;32mI (88839) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (88839) RTT: RTT = 52685 us[0m
+[0;32mI (88839) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (89839) RTT: RTT = 52685 us[0m
+[0;32mI (89839) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (89839) RTT: RTT = 52685 us[0m
+[0;32mI (89839) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (90859) RTT: RTT = 52685 us[0m
+[0;32mI (90859) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (90859) RTT: RTT = 52685 us[0m
+[0;32mI (90859) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (91859) RTT: RTT = 52685 us[0m
+[0;32mI (91859) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (91859) RTT: RTT = 52685 us[0m
+[0;32mI (91859) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (92879) RTT: RTT = 52685 us[0m
+[0;32mI (92879) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (92879) RTT: RTT = 52685 us[0m
+[0;32mI (92879) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (93879) RTT: RTT = 52685 us[0m
+[0;32mI (93879) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (93879) RTT: RTT = 52685 us[0m
+[0;32mI (93879) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (94899) RTT: RTT = 52685 us[0m
+[0;32mI (94899) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (94899) RTT: RTT = 52685 us[0m
+[0;32mI (94899) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (95899) RTT: RTT = 52685 us[0m
+[0;32mI (95899) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (95899) RTT: RTT = 52685 us[0m
+[0;32mI (95899) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (96919) RTT: RTT = 52685 us[0m
+[0;32mI (96919) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (96919) RTT: RTT = 52685 us[0m
+[0;32mI (96919) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (97919) RTT: RTT = 52685 us[0m
+[0;32mI (97919) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (97919) RTT: RTT = 52685 us[0m
+[0;32mI (97919) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (98939) RTT: RTT = 52685 us[0m
+[0;32mI (98939) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (98939) RTT: RTT = 52685 us[0m
+[0;32mI (98939) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (99939) RTT: RTT = 393252 us[0m
+[0;32mI (99939) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (99939) RTT: RTT = 52685 us[0m
+[0;32mI (99939) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (100959) RTT: RTT = 52685 us[0m
+[0;32mI (100959) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (100959) RTT: RTT = 52685 us[0m
+[0;32mI (100959) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (101959) RTT: RTT = 52685 us[0m
+[0;32mI (101959) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (101959) RTT: RTT = 52685 us[0m
+[0;32mI (101959) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (102979) RTT: RTT = 0 us[0m
+[0;32mI (102979) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (102989) RTT: RTT = 2 us[0m
+[0;32mI (102989) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (103979) RTT: RTT = 52685 us[0m
+[0;32mI (103979) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (103979) RTT: RTT = 52685 us[0m
+[0;32mI (103979) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (104999) RTT: RTT = 1073440064 us[0m
+[0;32mI (104999) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (104999) RTT: RTT = 52685 us[0m
+[0;32mI (105009) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (105999) RTT: RTT = 52685 us[0m
+[0;32mI (105999) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (105999) RTT: RTT = 52685 us[0m
+[0;32mI (105999) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (107019) RTT: RTT = 52685 us[0m
+[0;32mI (107019) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (107019) RTT: RTT = 52685 us[0m
+[0;32mI (107029) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (108019) RTT: RTT = 52685 us[0m
+[0;32mI (108019) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (108019) RTT: RTT = 52685 us[0m
+[0;32mI (108019) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (109039) RTT: RTT = 52685 us[0m
+[0;32mI (109049) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (109049) RTT: RTT = 52685 us[0m
+[0;32mI (109049) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (110039) RTT: RTT = 52685 us[0m
+[0;32mI (110039) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (110039) RTT: RTT = 52685 us[0m
+[0;32mI (110039) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (111059) RTT: RTT = 52685 us[0m
+[0;32mI (111059) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (111059) RTT: RTT = 52685 us[0m
+[0;32mI (111059) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (112059) RTT: RTT = 52685 us[0m
+[0;32mI (112059) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (112059) RTT: RTT = 52685 us[0m
+[0;32mI (112059) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (113079) RTT: RTT = 52685 us[0m
+[0;32mI (113079) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (113079) RTT: RTT = 52685 us[0m
+[0;32mI (113079) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (114079) RTT: RTT = 52685 us[0m
+[0;32mI (114079) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (114079) RTT: RTT = 52685 us[0m
+[0;32mI (114079) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (115099) RTT: RTT = 52685 us[0m
+[0;32mI (115099) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (115099) RTT: RTT = 52685 us[0m
+[0;32mI (115109) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (116099) RTT: RTT = 52685 us[0m
+[0;32mI (116099) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (116099) RTT: RTT = 52685 us[0m
+[0;32mI (116099) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (117119) RTT: RTT = 52685 us[0m
+[0;32mI (117119) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (117119) RTT: RTT = 52685 us[0m
+[0;32mI (117129) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (118119) RTT: RTT = 52685 us[0m
+[0;32mI (118119) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (118119) RTT: RTT = 52685 us[0m
+[0;32mI (118119) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (119139) RTT: RTT = 52685 us[0m
+[0;32mI (119139) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (119139) RTT: RTT = 52685 us[0m
+[0;32mI (119139) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (120139) RTT: RTT = 52685 us[0m
+[0;32mI (120139) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (120139) RTT: RTT = 52685 us[0m
+[0;32mI (120139) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (121159) RTT: RTT = 52685 us[0m
+[0;32mI (121159) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (121159) RTT: RTT = 52685 us[0m
+[0;32mI (121159) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (122159) RTT: RTT = 52685 us[0m
+[0;32mI (122159) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (122159) RTT: RTT = 52685 us[0m
+[0;32mI (122159) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (123179) RTT: RTT = 52685 us[0m
+[0;32mI (123179) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (123179) RTT: RTT = 52685 us[0m
+[0;32mI (123179) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (124179) RTT: RTT = 393251 us[0m
+[0;32mI (124179) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (124179) RTT: RTT = 52685 us[0m
+[0;32mI (124179) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (125199) RTT: RTT = 52685 us[0m
+[0;32mI (125199) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (125199) RTT: RTT = 52685 us[0m
+[0;32mI (125199) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (126199) RTT: RTT = 52685 us[0m
+[0;32mI (126199) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (126199) RTT: RTT = 52685 us[0m
+[0;32mI (126199) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (127219) RTT: RTT = 52685 us[0m
+[0;32mI (127219) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (127219) RTT: RTT = 52685 us[0m
+[0;32mI (127219) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (128219) RTT: RTT = 52685 us[0m
+[0;32mI (128219) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (128219) RTT: RTT = 52685 us[0m
+[0;32mI (128219) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (129239) RTT: RTT = 393251 us[0m
+[0;32mI (129239) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (129239) RTT: RTT = 52685 us[0m
+[0;32mI (129249) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (130239) RTT: RTT = 52685 us[0m
+[0;32mI (130239) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (130239) RTT: RTT = 52685 us[0m
+[0;32mI (130239) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (131259) RTT: RTT = 52685 us[0m
+[0;32mI (131259) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (131259) RTT: RTT = 52685 us[0m
+[0;32mI (131269) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (132259) RTT: RTT = 52685 us[0m
+[0;32mI (132259) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (132259) RTT: RTT = 52685 us[0m
+[0;32mI (132259) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (133279) RTT: RTT = 52685 us[0m
+[0;32mI (133279) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (133279) RTT: RTT = 52685 us[0m
+[0;32mI (133289) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (134279) RTT: RTT = 52685 us[0m
+[0;32mI (134279) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (134279) RTT: RTT = 52685 us[0m
+[0;32mI (134279) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (135299) RTT: RTT = 52685 us[0m
+[0;32mI (135299) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (135299) RTT: RTT = 52685 us[0m
+[0;32mI (135309) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (136299) RTT: RTT = 52685 us[0m
+[0;32mI (136299) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (136299) RTT: RTT = 52685 us[0m
+[0;32mI (136299) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (137319) RTT: RTT = 52685 us[0m
+[0;32mI (137319) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (137319) RTT: RTT = 52685 us[0m
+[0;32mI (137329) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (138319) RTT: RTT = 52685 us[0m
+[0;32mI (138319) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (138319) RTT: RTT = 52685 us[0m
+[0;32mI (138319) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (139339) RTT: RTT = 52685 us[0m
+[0;32mI (139339) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (139349) RTT: RTT = 52685 us[0m
+[0;32mI (139349) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (140339) RTT: RTT = 52685 us[0m
+[0;32mI (140339) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (140339) RTT: RTT = 52685 us[0m
+[0;32mI (140339) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (141359) RTT: RTT = 52685 us[0m
+[0;32mI (141359) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (141359) RTT: RTT = 52685 us[0m
+[0;32mI (141359) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (142359) RTT: RTT = 52685 us[0m
+[0;32mI (142359) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (142359) RTT: RTT = 52685 us[0m
+[0;32mI (142359) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (143379) RTT: RTT = 52685 us[0m
+[0;32mI (143379) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (143379) RTT: RTT = 52685 us[0m
+[0;32mI (143379) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (144379) RTT: RTT = 393251 us[0m
+[0;32mI (144379) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (144379) RTT: RTT = 52685 us[0m
+[0;32mI (144379) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (145399) RTT: RTT = 52685 us[0m
+[0;32mI (145399) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (145399) RTT: RTT = 52685 us[0m
+[0;32mI (145399) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (146399) RTT: RTT = 393251 us[0m
+[0;32mI (146399) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (146399) RTT: RTT = 52685 us[0m
+[0;32mI (146399) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (147419) RTT: RTT = 52685 us[0m
+[0;32mI (147419) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (147429) RTT: RTT = 52685 us[0m
+[0;32mI (147429) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (148419) RTT: RTT = 52685 us[0m
+[0;32mI (148419) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (148419) RTT: RTT = 52685 us[0m
+[0;32mI (148419) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (149439) RTT: RTT = 52685 us[0m
+[0;32mI (149439) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (149449) RTT: RTT = 52685 us[0m
+[0;32mI (149449) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (150439) RTT: RTT = 52685 us[0m
+[0;32mI (150439) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (150439) RTT: RTT = 52685 us[0m
+[0;32mI (150439) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (151459) RTT: RTT = 1073460260 us[0m
+[0;32mI (151459) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (151459) RTT: RTT = 52685 us[0m
+[0;32mI (151469) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (152459) RTT: RTT = 52685 us[0m
+[0;32mI (152459) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (152459) RTT: RTT = 52685 us[0m
+[0;32mI (152459) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (153479) RTT: RTT = 52685 us[0m
+[0;32mI (153479) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (153479) RTT: RTT = 52685 us[0m
+[0;32mI (153489) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (154479) RTT: RTT = 52685 us[0m
+[0;32mI (154479) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (154479) RTT: RTT = 52685 us[0m
+[0;32mI (154479) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (155499) RTT: RTT = 52685 us[0m
+[0;32mI (155499) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (155499) RTT: RTT = -888667801 us[0m
+[0;32mI (155499) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (156499) RTT: RTT = 52685 us[0m
+[0;32mI (156499) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (156499) RTT: RTT = 52685 us[0m
+[0;32mI (156499) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (157519) RTT: RTT = 52685 us[0m
+[0;32mI (157519) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (157519) RTT: RTT = 52685 us[0m
+[0;32mI (157519) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (158519) RTT: RTT = 52685 us[0m
+[0;32mI (158519) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (158519) RTT: RTT = 52685 us[0m
+[0;32mI (158519) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (159539) RTT: RTT = 52685 us[0m
+[0;32mI (159539) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (159539) RTT: RTT = 52685 us[0m
+[0;32mI (159549) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (160539) RTT: RTT = 52685 us[0m
+[0;32mI (160539) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (160539) RTT: RTT = 52685 us[0m
+[0;32mI (160539) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (161559) RTT: RTT = 52685 us[0m
+[0;32mI (161559) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (161559) RTT: RTT = 52685 us[0m
+[0;32mI (161569) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (162559) RTT: RTT = 52685 us[0m
+[0;32mI (162559) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (162559) RTT: RTT = 52685 us[0m
+[0;32mI (162559) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (163579) RTT: RTT = 52685 us[0m
+[0;32mI (163579) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (163579) RTT: RTT = 52685 us[0m
+[0;32mI (163579) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (164579) RTT: RTT = 52685 us[0m
+[0;32mI (164579) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (164579) RTT: RTT = 52685 us[0m
+[0;32mI (164579) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (165599) RTT: RTT = 52685 us[0m
+[0;32mI (165599) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (165599) RTT: RTT = 52685 us[0m
+[0;32mI (165599) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (166599) RTT: RTT = 52685 us[0m
+[0;32mI (166599) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (166599) RTT: RTT = 52685 us[0m
+[0;32mI (166599) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (167619) RTT: RTT = 52685 us[0m
+[0;32mI (167619) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (167619) RTT: RTT = 52685 us[0m
+[0;32mI (167619) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (168619) RTT: RTT = 393251 us[0m
+[0;32mI (168619) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (168619) RTT: RTT = 52685 us[0m
+[0;32mI (168619) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (169639) RTT: RTT = 52685 us[0m
+[0;32mI (169639) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (169649) RTT: RTT = 52685 us[0m
+[0;32mI (169649) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (170639) RTT: RTT = 52685 us[0m
+[0;32mI (170639) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (170639) RTT: RTT = 52685 us[0m
+[0;32mI (170639) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (171659) RTT: RTT = 52685 us[0m
+[0;32mI (171659) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (171659) RTT: RTT = 52685 us[0m
+[0;32mI (171669) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (172659) RTT: RTT = 52685 us[0m
+[0;32mI (172659) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (172659) RTT: RTT = 52685 us[0m
+[0;32mI (172659) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (173679) RTT: RTT = 393251 us[0m
+[0;32mI (173679) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (173679) RTT: RTT = 52685 us[0m
+[0;32mI (173679) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (174679) RTT: RTT = 52685 us[0m
+[0;32mI (174679) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (174679) RTT: RTT = 52685 us[0m
+[0;32mI (174679) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (175699) RTT: RTT = 52685 us[0m
+[0;32mI (175699) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (175699) RTT: RTT = 52685 us[0m
+[0;32mI (175709) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (176699) RTT: RTT = 52685 us[0m
+[0;32mI (176699) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (176699) RTT: RTT = 52685 us[0m
+[0;32mI (176699) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (177719) RTT: RTT = 52685 us[0m
+[0;32mI (177719) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (177719) RTT: RTT = 52685 us[0m
+[0;32mI (177729) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (178719) RTT: RTT = 393251 us[0m
+[0;32mI (178719) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (178719) RTT: RTT = 52685 us[0m
+[0;32mI (178719) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (179739) RTT: RTT = 52685 us[0m
+[0;32mI (179739) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (179739) RTT: RTT = 52685 us[0m
+[0;32mI (179749) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (180739) RTT: RTT = 52685 us[0m
+[0;32mI (180739) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (180739) RTT: RTT = 52685 us[0m
+[0;32mI (180739) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (181759) RTT: RTT = 52685 us[0m
+[0;32mI (181759) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (181759) RTT: RTT = 52685 us[0m
+[0;32mI (181769) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (182759) RTT: RTT = 52685 us[0m
+[0;32mI (182759) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (182759) RTT: RTT = 52685 us[0m
+[0;32mI (182759) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (183779) RTT: RTT = 52685 us[0m
+[0;32mI (183779) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (183779) RTT: RTT = 52685 us[0m
+[0;32mI (183789) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (184779) RTT: RTT = 52685 us[0m
+[0;32mI (184779) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (184779) RTT: RTT = 52685 us[0m
+[0;32mI (184779) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (185799) RTT: RTT = 52685 us[0m
+[0;32mI (185799) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (185799) RTT: RTT = 52685 us[0m
+[0;32mI (185799) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (186799) RTT: RTT = 52685 us[0m
+[0;32mI (186799) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (186799) RTT: RTT = 52685 us[0m
+[0;32mI (186799) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (187819) RTT: RTT = 52685 us[0m
+[0;32mI (187819) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (187819) RTT: RTT = 52685 us[0m
+[0;32mI (187819) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (188819) RTT: RTT = 52685 us[0m
+[0;32mI (188819) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (188819) RTT: RTT = 52685 us[0m
+[0;32mI (188819) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (189839) RTT: RTT = 52685 us[0m
+[0;32mI (189839) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (189839) RTT: RTT = 52685 us[0m
+[0;32mI (189839) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (190839) RTT: RTT = 52685 us[0m
+[0;32mI (190839) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (190839) RTT: RTT = 52685 us[0m
+[0;32mI (190839) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (191859) RTT: RTT = 52685 us[0m
+[0;32mI (191859) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (191859) RTT: RTT = 52685 us[0m
+[0;32mI (191859) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (192859) RTT: RTT = 52685 us[0m
+[0;32mI (192859) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (192859) RTT: RTT = 52685 us[0m
+[0;32mI (192859) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (193879) RTT: RTT = 52685 us[0m
+[0;32mI (193879) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (193889) RTT: RTT = 52685 us[0m
+[0;32mI (193889) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (194879) RTT: RTT = 52685 us[0m
+[0;32mI (194879) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (194879) RTT: RTT = 52685 us[0m
+[0;32mI (194879) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (195899) RTT: RTT = 393251 us[0m
+[0;32mI (195899) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (195899) RTT: RTT = 52685 us[0m
+[0;32mI (195909) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (196899) RTT: RTT = 52685 us[0m
+[0;32mI (196899) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (196899) RTT: RTT = 52685 us[0m
+[0;32mI (196899) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (197919) RTT: RTT = 52685 us[0m
+[0;32mI (197919) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (197919) RTT: RTT = 52685 us[0m
+[0;32mI (197929) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (198919) RTT: RTT = 52685 us[0m
+[0;32mI (198919) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (198919) RTT: RTT = 52685 us[0m
+[0;32mI (198919) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (199939) RTT: RTT = 52685 us[0m
+[0;32mI (199939) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (199939) RTT: RTT = 52685 us[0m
+[0;32mI (199949) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (200939) RTT: RTT = 52685 us[0m
+[0;32mI (200939) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (200939) RTT: RTT = 52685 us[0m
+[0;32mI (200939) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (201959) RTT: RTT = 52685 us[0m
+[0;32mI (201959) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (201959) RTT: RTT = 52685 us[0m
+[0;32mI (201969) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (202959) RTT: RTT = 52685 us[0m
+[0;32mI (202959) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (202959) RTT: RTT = 52685 us[0m
+[0;32mI (202959) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (203979) RTT: RTT = 52685 us[0m
+[0;32mI (203979) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (203979) RTT: RTT = 52685 us[0m
+[0;32mI (203979) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (204979) RTT: RTT = 52685 us[0m
+[0;32mI (204979) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (204979) RTT: RTT = 52685 us[0m
+[0;32mI (204979) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (205999) RTT: RTT = 52685 us[0m
+[0;32mI (205999) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (205999) RTT: RTT = 52685 us[0m
+[0;32mI (206009) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (206999) RTT: RTT = 52685 us[0m
+[0;32mI (206999) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (206999) RTT: RTT = 52685 us[0m
+[0;32mI (206999) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (208019) RTT: RTT = 52685 us[0m
+[0;32mI (208019) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (208019) RTT: RTT = 52685 us[0m
+[0;32mI (208019) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (209019) RTT: RTT = 52685 us[0m
+[0;32mI (209019) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (209019) RTT: RTT = 52685 us[0m
+[0;32mI (209019) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (210039) RTT: RTT = 52685 us[0m
+[0;32mI (210039) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (210039) RTT: RTT = 52685 us[0m
+[0;32mI (210039) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (211039) RTT: RTT = 52685 us[0m
+[0;32mI (211039) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (211039) RTT: RTT = 52685 us[0m
+[0;32mI (211039) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (212059) RTT: RTT = 52685 us[0m
+[0;32mI (212059) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (212059) RTT: RTT = 52685 us[0m
+[0;32mI (212059) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (213059) RTT: RTT = 393251 us[0m
+[0;32mI (213059) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (213059) RTT: RTT = 52685 us[0m
+[0;32mI (213059) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (214079) RTT: RTT = 52685 us[0m
+[0;32mI (214079) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (214089) RTT: RTT = 52685 us[0m
+[0;32mI (214089) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (215079) RTT: RTT = 52685 us[0m
+[0;32mI (215079) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (215079) RTT: RTT = 52685 us[0m
+[0;32mI (215079) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (216099) RTT: RTT = 1073012932 us[0m
+[0;32mI (216099) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (216099) RTT: RTT = 52685 us[0m
+[0;32mI (216099) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (217099) RTT: RTT = 52685 us[0m
+[0;32mI (217099) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (217099) RTT: RTT = 52685 us[0m
+[0;32mI (217099) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (218119) RTT: RTT = 52685 us[0m
+[0;32mI (218119) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (218119) RTT: RTT = 52685 us[0m
+[0;32mI (218119) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (219119) RTT: RTT = 52685 us[0m
+[0;32mI (219119) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (219119) RTT: RTT = 52685 us[0m
+[0;32mI (219119) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (220139) RTT: RTT = 52685 us[0m
+[0;32mI (220139) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (220139) RTT: RTT = 52685 us[0m
+[0;32mI (220149) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (221139) RTT: RTT = 52685 us[0m
+[0;32mI (221139) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (221139) RTT: RTT = 52685 us[0m
+[0;32mI (221139) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (222159) RTT: RTT = 52685 us[0m
+[0;32mI (222159) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (222159) RTT: RTT = 52685 us[0m
+[0;32mI (222169) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (223159) RTT: RTT = 52685 us[0m
+[0;32mI (223159) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (223159) RTT: RTT = 52685 us[0m
+[0;32mI (223159) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (224179) RTT: RTT = 52685 us[0m
+[0;32mI (224179) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (224179) RTT: RTT = 52685 us[0m
+[0;32mI (224189) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (225179) RTT: RTT = 52685 us[0m
+[0;32mI (225179) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (225179) RTT: RTT = 52685 us[0m
+[0;32mI (225179) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (226199) RTT: RTT = 52685 us[0m
+[0;32mI (226199) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (226199) RTT: RTT = 52685 us[0m
+[0;32mI (226209) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (227199) RTT: RTT = 52685 us[0m
+[0;32mI (227199) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (227199) RTT: RTT = 52685 us[0m
+[0;32mI (227199) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (228219) RTT: RTT = 52685 us[0m
+[0;32mI (228219) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (228219) RTT: RTT = 52685 us[0m
+[0;32mI (228229) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (229219) RTT: RTT = 52685 us[0m
+[0;32mI (229219) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (229219) RTT: RTT = 52685 us[0m
+[0;32mI (229219) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (230239) RTT: RTT = 52685 us[0m
+[0;32mI (230239) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (230239) RTT: RTT = 52685 us[0m
+[0;32mI (230249) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (231239) RTT: RTT = 52685 us[0m
+[0;32mI (231239) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (231239) RTT: RTT = 52685 us[0m
+[0;32mI (231239) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (232259) RTT: RTT = 52685 us[0m
+[0;32mI (232259) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (232259) RTT: RTT = 52685 us[0m
+[0;32mI (232269) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (233259) RTT: RTT = 52685 us[0m
+[0;32mI (233259) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (233259) RTT: RTT = 52685 us[0m
+[0;32mI (233259) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (234279) RTT: RTT = 52685 us[0m
+[0;32mI (234279) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (234279) RTT: RTT = 52685 us[0m
+[0;32mI (234279) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (235279) RTT: RTT = 393251 us[0m
+[0;32mI (235279) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (235279) RTT: RTT = 52685 us[0m
+[0;32mI (235279) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (236299) RTT: RTT = 393252 us[0m
+[0;32mI (236299) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (236299) RTT: RTT = 52685 us[0m
+[0;32mI (236309) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (237299) RTT: RTT = 52685 us[0m
+[0;32mI (237299) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (237299) RTT: RTT = 52685 us[0m
+[0;32mI (237299) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (238319) RTT: RTT = 52685 us[0m
+[0;32mI (238319) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (238319) RTT: RTT = 52685 us[0m
+[0;32mI (238329) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (239319) RTT: RTT = 52685 us[0m
+[0;32mI (239319) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (239319) RTT: RTT = 52685 us[0m
+[0;32mI (239319) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (240339) RTT: RTT = 52685 us[0m
+[0;32mI (240339) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (240339) RTT: RTT = 52685 us[0m
+[0;32mI (240349) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (241339) RTT: RTT = 52685 us[0m
+[0;32mI (241339) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (241339) RTT: RTT = 52685 us[0m
+[0;32mI (241339) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (242359) RTT: RTT = 52685 us[0m
+[0;32mI (242359) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (242359) RTT: RTT = 52685 us[0m
+[0;32mI (242369) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (243359) RTT: RTT = 52685 us[0m
+[0;32mI (243359) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (243359) RTT: RTT = 52685 us[0m
+[0;32mI (243359) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (244379) RTT: RTT = 52685 us[0m
+[0;32mI (244379) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (244379) RTT: RTT = 52685 us[0m
+[0;32mI (244389) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (245379) RTT: RTT = 52685 us[0m
+[0;32mI (245379) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (245379) RTT: RTT = 52685 us[0m
+[0;32mI (245379) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (246399) RTT: RTT = 1073414348 us[0m
+[0;32mI (246399) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (246399) RTT: RTT = 52685 us[0m
+[0;32mI (246399) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 26
+Status code is 0
+[0;32mI (247399) RTT: RTT = 52685 us[0m
+[0;32mI (247399) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (247399) RTT: RTT = 52685 us[0m
+[0;32mI (247399) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (248419) RTT: RTT = 52685 us[0m
+[0;32mI (248419) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (248419) RTT: RTT = 52685 us[0m
+[0;32mI (248419) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (249419) RTT: RTT = 52685 us[0m
+[0;32mI (249419) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (249419) RTT: RTT = 52685 us[0m
+[0;32mI (249419) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (250439) RTT: RTT = 52685 us[0m
+[0;32mI (250439) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (250439) RTT: RTT = 52685 us[0m
+[0;32mI (250439) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (251439) RTT: RTT = 52685 us[0m
+[0;32mI (251439) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (251439) RTT: RTT = 52685 us[0m
+[0;32mI (251439) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (252459) RTT: RTT = 52685 us[0m
+[0;32mI (252459) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (252459) RTT: RTT = 52685 us[0m
+[0;32mI (252459) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (253459) RTT: RTT = 52685 us[0m
+[0;32mI (253459) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (253459) RTT: RTT = 52685 us[0m
+[0;32mI (253459) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (254479) RTT: RTT = 1 us[0m
+[0;32mI (254479) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (254479) RTT: RTT = 52685 us[0m
+[0;32mI (254489) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (255479) RTT: RTT = 52685 us[0m
+[0;32mI (255479) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (255479) RTT: RTT = 52685 us[0m
+[0;32mI (255479) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (256499) RTT: RTT = 1073440064 us[0m
+[0;32mI (256499) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (256499) RTT: RTT = 52685 us[0m
+[0;32mI (256509) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (257499) RTT: RTT = 393251 us[0m
+[0;32mI (257499) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (257499) RTT: RTT = 52685 us[0m
+[0;32mI (257499) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (258519) RTT: RTT = 52685 us[0m
+[0;32mI (258519) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (258519) RTT: RTT = 52685 us[0m
+[0;32mI (258529) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (259519) RTT: RTT = 52685 us[0m
+[0;32mI (259519) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (259519) RTT: RTT = 52685 us[0m
+[0;32mI (259519) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (260539) RTT: RTT = 52685 us[0m
+[0;32mI (260539) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (260539) RTT: RTT = 52685 us[0m
+[0;32mI (260549) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (261539) RTT: RTT = 52685 us[0m
+[0;32mI (261539) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (261539) RTT: RTT = 52685 us[0m
+[0;32mI (261539) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (262559) RTT: RTT = 52685 us[0m
+[0;32mI (262559) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (262559) RTT: RTT = 52685 us[0m
+[0;32mI (262559) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (263559) RTT: RTT = 52685 us[0m
+[0;32mI (263559) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (263559) RTT: RTT = 52685 us[0m
+[0;32mI (263559) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (264579) RTT: RTT = 52685 us[0m
+[0;32mI (264579) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (264579) RTT: RTT = 52685 us[0m
+[0;32mI (264579) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (265579) RTT: RTT = 52685 us[0m
+[0;32mI (265579) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (265579) RTT: RTT = 52685 us[0m
+[0;32mI (265579) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (266599) RTT: RTT = 52685 us[0m
+[0;32mI (266599) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (266599) RTT: RTT = 52685 us[0m
+[0;32mI (266609) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (267599) RTT: RTT = 52685 us[0m
+[0;32mI (267599) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (267599) RTT: RTT = 52685 us[0m
+[0;32mI (267599) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (268619) RTT: RTT = 52685 us[0m
+[0;32mI (268619) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (268619) RTT: RTT = 52685 us[0m
+[0;32mI (268619) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (269619) RTT: RTT = 52685 us[0m
+[0;32mI (269619) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (269619) RTT: RTT = 52685 us[0m
+[0;32mI (269619) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (270639) RTT: RTT = 52685 us[0m
+[0;32mI (270639) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (270639) RTT: RTT = 52685 us[0m
+[0;32mI (270639) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (271639) RTT: RTT = 52685 us[0m
+[0;32mI (271639) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (271639) RTT: RTT = 52685 us[0m
+[0;32mI (271639) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (272659) RTT: RTT = 52685 us[0m
+[0;32mI (272659) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (272659) RTT: RTT = 52685 us[0m
+[0;32mI (272659) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (273659) RTT: RTT = 52685 us[0m
+[0;32mI (273659) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (273659) RTT: RTT = 52685 us[0m
+[0;32mI (273659) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (274679) RTT: RTT = 52685 us[0m
+[0;32mI (274679) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (274679) RTT: RTT = 52685 us[0m
+[0;32mI (274679) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (275679) RTT: RTT = 52685 us[0m
+[0;32mI (275679) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (275679) RTT: RTT = 52685 us[0m
+[0;32mI (275679) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (276699) RTT: RTT = 52685 us[0m
+[0;32mI (276699) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (276699) RTT: RTT = 52685 us[0m
+[0;32mI (276699) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (277699) RTT: RTT = 52685 us[0m
+[0;32mI (277699) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (277699) RTT: RTT = 52685 us[0m
+[0;32mI (277699) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (278719) RTT: RTT = 52685 us[0m
+[0;32mI (278719) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (278719) RTT: RTT = 52685 us[0m
+[0;32mI (278719) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (279719) RTT: RTT = 393251 us[0m
+[0;32mI (279719) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (279719) RTT: RTT = 52685 us[0m
+[0;32mI (279719) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (280739) RTT: RTT = 52685 us[0m
+[0;32mI (280739) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (280739) RTT: RTT = 52685 us[0m
+[0;32mI (280739) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (281739) RTT: RTT = 52685 us[0m
+[0;32mI (281739) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (281739) RTT: RTT = 52685 us[0m
+[0;32mI (281739) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 25
+Status code is 0
+[0;32mI (282759) RTT: RTT = 52685 us[0m
+[0;32mI (282759) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (282759) RTT: RTT = 52685 us[0m
+[0;32mI (282769) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m

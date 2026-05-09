@@ -1,0 +1,769 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5\tools/idf_monitor.py -p COM10 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Espressif\frameworks\esp-idf-v5.5\projects\gatt_server_v3\build\gatt_server_demos.elf C:\Espressif\frameworks\esp-idf-v5.5\projects\gatt_server_v3\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5\tools\idf.py'
+eH�"%=5
+[0;32mI (41) bo�ets Jul 29 2019 12:21:46[0m
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df1ch (122652) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df44 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df6c vaddr=3ffbdb60 size=020ach (  8364) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=75654h (480852) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a567c vaddr=3ffbfc0c size=029a0h ( 10656) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8024 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  548f35a17...[0m
+[0;32mI (400) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (408) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (412) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (613) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (953) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (963) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (973) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (983) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (983) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (983) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (983) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (993) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (1003) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (1003) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (1013) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1013) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1023) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2953) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2953) main_task: Returned from app_main()[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (3973) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (3973) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (3983) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+[0;32mI (4413) GATTS_DEMO: Connected, conn_id 0, remote 53:a7:a1:ab:6f:f9[0m
+[0;32mI (4583) GATTS_DEMO: Connection params update, status 0, conn_int 6, latency 0, timeout 500[0m
+[0;32mI (4923) GATTS_DEMO: Connection params update, status 0, conn_int 30, latency 0, timeout 400[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (7003) RTT: RTT = 52685 us[0m
+[0;32mI (7003) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (7013) RTT: RTT = 52685 us[0m
+I (7013) GATTS_DEMO: Confirm receive, status 0, attr_handle 45
+[1;31mE (7013) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (10043) RTT: RTT = 52685 us[0m
+[0;32mI (10043) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (10053) RTT: RTT = 52685 us[0m
+[0;32mI (10053) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+[1;31mE (10053) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+[0;33mW (10983) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x8 dev_find 1[0m
+[0;32mI (10983) GATTS_DEMO: Disconnected, remote 53:a7:a1:ab:6f:f9, reason 0x08[0m
+Disconnected! Going to sleep...
+[1;31mE (10983) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (11083) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (11083) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (11093) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (12113) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (12113) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (12123) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (13143) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (13143) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (13153) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (14173) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (14173) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (14183) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (15203) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (15203) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (15213) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (16233) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (16233) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (16243) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (17263) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (17263) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (17273) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (18293) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (18293) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (18303) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (19323) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (19323) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (19333) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (20353) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (20353) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (20363) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (21383) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (21383) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (21393) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (22413) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (22413) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (22423) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (23443) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (23443) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (23453) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (24473) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (24473) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (24483) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (25503) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (25503) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (25513) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+e       : DIO
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df1ch (122652) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df44 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df6c vaddr=3ffbdb60 size=020ach (  8364) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=75654h (480852) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a567c vaddr=3ffbfc0c size=029a0h ( 10656) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8024 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  548f35a17...[0m
+[0;32mI (400) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (408) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (412) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (533) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (613) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+Mode       : DIO
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df1ch (122652) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df44 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df6c vaddr=3ffbdb60 size=020ach (  8364) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=75654h (480852) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a567c vaddr=3ffbfc0c size=029a0h ( 10656) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8024 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  548f35a17...[0m
+[0;32mI (400) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (408) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (412) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (613) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (963) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (983) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (993) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (993) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (1003) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (1003) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (1013) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (1013) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (1023) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (1023) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (1023) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1033) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1033) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2973) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2973) main_task: Returned from app_main()[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (5993) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (5993) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (6003) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (7023) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (7023) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (7033) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (8053) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (8053) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (8063) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (9083) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (9083) BT_LOG: eets Jul 29 2019 12:21:46[0m
+
+rst:0x10 (RTCWDT_RTC_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (30) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df1ch (122652) map[0m
+[0;32mI (131) esp_image: segment 1: paddr=0002df44 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df6c vaddr=3ffbdb60 size=020ach (  8364) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=75654h (480852) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a567c vaddr=3ffbfc0c size=029a0h ( 10656) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8024 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (364) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (383) app_init: Application information:[0m
+[0;32mI (383) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  548f35a17...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (444) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (455) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (484) main_task: Started on CPU0[0m
+[0;32mI (494) main_task: Calling app_main()[0m
+[1;31mE (494) MAIN: START MAIN[0m
+[0;32mI (524) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (524) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (534) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (924) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (934) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (954) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (954) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (954) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (954) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (964) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (964) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (974) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (974) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (984) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (984) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (984) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (994) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2924) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2924) main_task: Returned from app_main()[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (5944) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (5944) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (5954) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (6974) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (6974) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (6984) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (8004) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (8004) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (8014) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (11034) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (11034) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (11044) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (12064) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (12064) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (12074) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (13094) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (13094) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (13104) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (14124) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (14124) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (14134) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (17154) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (17154) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (17164) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (18184) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (18184) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (18194) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (19214) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (19214) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (19224) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (20244) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (20244) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (20254) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+[1;31mE (26244) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (26244) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (26244) task_wdt: Tasks currently running:[0m
+[1;31mE (26244) task_wdt: CPU 0: DHT_task[0m
+[1;31mE (26244) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (26244) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x40113D32:0x3FFBEF70 0x40114148:0x3FFBEF90 0x4008423D:0x3FFBEFC0 0x40081435:0x3FFCE190 0x40081453:0x3FFCE1B0 0x400D975B:0x3FFCE1D0 0x400D958D:0x3FFCE210 0x40091141:0x3FFCE2B0
+
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (27274) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (27274) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (27284) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (28304) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (28304) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (28314) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (29334) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (29334) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (29344) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (34364) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (34364) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (34374) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (35394) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (35394) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (35404) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (36424) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (36424) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (36434) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (37454) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (37454) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (37464) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (38484) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (38484) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (38494) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (39514) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (39514) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (39524) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (40544) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (40544) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (40554) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (43574) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (43574) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (43584) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (44604) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (44604) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (44614) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (47634) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (47634) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (47644) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (48664) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (48664) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (48674) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (49694) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (49694) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (49704) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (50724) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (50724) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (50734) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (51754) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (51754) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (51764) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (52784) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (52784) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (52794) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (53814) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (53814) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (53824) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (54844) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (54844) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (54854) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+[1;31mE (60844) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (60844) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (60844) task_wdt: Tasks currently running:[0m
+[1;31mE (60844) task_wdt: CPU 0: DHT_task[0m
+[1;31mE (60844) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (60844) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x40113D32:0x3FFBEF70 0x40114148:0x3FFBEF90 0x4008423D:0x3FFBEFC0 0x4008140E:0x3FFCE190 0x40081453:0x3FFCE1B0 0x400D975B:0x3FFCE1D0 0x400D958D:0x3FFCE210 0x40091141:0x3FFCE2B0
+
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (61874) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (61874) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (61884) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (62904) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (62904) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (62914) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (63934) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (63934) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (63944) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (64964) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (64964) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (64974) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (65994) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (65994) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (66004) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (67024) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (67024) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (67034) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (68054) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (68054) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (68064) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (69084) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (69084) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (69094) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (70114) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (70114) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (70124) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (71144) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (71144) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (71154) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (72174) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (72174) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (72184) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (73204) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (73204) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (73214) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (74234) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (74234) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (74244) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 10 s
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (75264) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (75264) BT_LOG: es

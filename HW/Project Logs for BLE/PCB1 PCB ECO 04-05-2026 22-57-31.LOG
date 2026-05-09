@@ -1,0 +1,5 @@
+Added Component: Designator=*1(ESP32-WROOM-32D)
+Added Pin To Net: NetName=DHT_DATA Pin=*1-10
+Added Pin To Net: NetName=GND Pin=*1-19
+Added Pin To Net: NetName=5V Pin=*1-38
+Added Member To Class: ClassName=Sheet1 Member=Component *1 ESP32 WROOM 32

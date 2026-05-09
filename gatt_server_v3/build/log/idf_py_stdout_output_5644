@@ -1,0 +1,716 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5\tools/idf_monitor.py -p COM10 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Espressif\frameworks\esp-idf-v5.5\projects\gatt_server_v3\build\gatt_server_demos.elf C:\Espressif\frameworks\esp-idf-v5.5\projects\gatt_server_v3\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5\tools\idf.py'
+5����      : DIO�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1dbd4h (121812) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002dbfc vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (130) esp_image: segment 2: paddr=0002dc24 vaddr=3ffbdb60 size=023f4h (  9204) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=75004h (479236) map[0m
+[0;32mI (305) esp_image: segment 4: paddr=000a502c vaddr=3ffbff54 size=02638h (  9784) load[0m
+[0;32mI (309) esp_image: segment 5: paddr=000a766c vaddr=40080000 size=17c70h ( 97392) load[0m
+[0;32mI (359) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (359) boot: Disabling RNG early entropy source...[0m
+[0;32mI (369) cpu_start: Multicore app[0m
+[0;32mI (378) cpu_start: Pro cpu start user code[0m
+[0;32mI (378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (378) app_init: Application information:[0m
+[0;32mI (378) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (383) app_init: App version:      v5.5-dirty[0m
+[0;32mI (387) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (392) app_init: ELF file SHA256:  3123f9a2b...[0m
+[0;32mI (396) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (400) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (404) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (408) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (412) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (418) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (423) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (434) heap_init: At 3FFC6CC8 len 00019338 (100 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (444) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 40097C70 len 00008390 (32 KiB): IRAM[0m
+[0;32mI (457) spi_flash: detected chip: generic[0m
+[0;32mI (459) spi_flash: flash io: dio[0m
+[0;33mW (462) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (475) coexist: coex firmware version: 831ec70[0m
+[0;32mI (479) main_task: Started on CPU0[0m
+[0;32mI (489) main_task: Calling app_main()[0m
+[1;31mE (489) MAIN: START MAIN[0m
+[0;32mI (519) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (519) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (529) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (609) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (969) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (979) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (999) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (999) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (999) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (999) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (1009) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (1009) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (1019) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (1019) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (1029) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (1029) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1039) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1039) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2979) WakeupLatency: Time = 1073492436 us[0m
+[0;32mI (2979) main_task: Returned from app_main()[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (3999) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (3999) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (5009) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (5009) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (8029) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (8029) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (9039) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (9039) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (10059) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (10059) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (11069) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (11069) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (12089) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (12089) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (13099) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (13099) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 64 
+Humidity is 126
+Status code is 0
+[0;33mW (14119) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (14119) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;32mI (14709) GATTS_DEMO: Connected, conn_id 0, remote 7f:69:c1:d1:46:f8[0m
+[0;32mI (14879) GATTS_DEMO: Connection params update, status 0, conn_int 6, latency 0, timeout 500[0m
+Temperature is 64 
+Humidity is 126
+Status code is 0
+[0;32mI (15129) RTT: RTT = 52685 us[0m
+[0;32mI (15129) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (15129) RTT: RTT = 52685 us[0m
+[0;32mI (15129) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+[0;32mI (15219) GATTS_DEMO: Connection params update, status 0, conn_int 30, latency 0, timeout 400[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;32mI (18159) RTT: RTT = 52685 us[0m
+[0;32mI (18159) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (18159) RTT: RTT = 52685 us[0m
+[0;32mI (18169) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;32mI (19169) RTT: RTT = 52685 us[0m
+[0;32mI (19169) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (19169) RTT: RTT = 52685 us[0m
+[0;32mI (19169) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;32mI (20199) RTT: RTT = 52685 us[0m
+[0;32mI (20199) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (20209) RTT: RTT = 52685 us[0m
+[0;32mI (20209) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;32mI (21209) RTT: RTT = 52685 us[0m
+[0;32mI (21209) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (21209) RTT: RTT = 52685 us[0m
+[0;32mI (21209) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;32mI (24239) RTT: RTT = 52685 us[0m
+[0;32mI (24239) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (24239) RTT: RTT = 52685 us[0m
+[0;32mI (24249) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;32mI (25249) RTT: RTT = 52685 us[0m
+[0;32mI (25249) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (25249) RTT: RTT = 52685 us[0m
+[0;32mI (25249) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;32mI (26279) RTT: RTT = 52685 us[0m
+[0;32mI (26279) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (26279) RTT: RTT = 52685 us[0m
+[0;32mI (26289) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;32mI (27289) RTT: RTT = 52685 us[0m
+[0;32mI (27289) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (27289) RTT: RTT = 52685 us[0m
+[0;32mI (27289) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;32mI (28319) RTT: RTT = 52685 us[0m
+[0;32mI (28319) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (28319) RTT: RTT = 52685 us[0m
+[0;32mI (28329) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;32mI (29329) RTT: RTT = 52685 us[0m
+[0;32mI (29329) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (29329) RTT: RTT = 52685 us[0m
+[0;32mI (29329) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;32mI (30359) RTT: RTT = 52685 us[0m
+[0;32mI (30359) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (30359) RTT: RTT = 52685 us[0m
+[0;32mI (30369) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;32mI (31369) RTT: RTT = 52685 us[0m
+[0;32mI (31369) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (31369) RTT: RTT = 52685 us[0m
+[0;32mI (31369) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+[0;33mW (33979) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x13 dev_find 1[0m
+[0;32mI (33979) GATTS_DEMO: Disconnected, remote 7f:69:c1:d1:46:f8, reason 0x13[0m
+Disconnected! Going to sleep...
+Entering light sleep for 30 s
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (34399) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (34399) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (35409) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (35409) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (36429) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (36429) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (37439) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (37439) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (38459) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (38459) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (39469) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (39469) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (40489) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (40489) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (41499) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (41499) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (42519) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (42519) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (43529) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (43529) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (44549) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (44549) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (45559) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (45559) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (46579) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (46579) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (47589) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (47589) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (48609) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (48609) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (49619) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (49619) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (50639) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (50639) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (51649) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (51649) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (52669) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (52669) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (53679) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (53679) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (54699) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (54699) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (55709) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (55709) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (56729) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (56729) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (57739) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (57739) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (58759) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (58759) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (59769) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (59769) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (60789) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (60789) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (61799) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (61799) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (62819) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (62819) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (63829) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (63829) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (64849) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (64849) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (65859) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (65859) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (66879) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (66879) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (67889) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (67889) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (68909) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (68909) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (69919) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (69919) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (70939) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (70939) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (71949) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (71949) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (72969) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (72969) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (73979) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (73979) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (74999) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (74999) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (76009) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (76009) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (77029) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (77029) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (78039) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (78039) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (79059) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (79059) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (80069) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (80069) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (81089) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (81089) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (82099) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (82099) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (83119) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (83119) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (84129) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (84129) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (85149) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (85149) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (86159) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (86159) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (87179) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (87179) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (88189) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (88189) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1dbd4h (121812) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002dbfc vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (130) esp_image: segment 2: paddr=0002dc24 vaddr=3ffbdb60 size=023f4h (  9204) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=75004h (479236) map[0m
+[0;32mI (305) esp_image: segment 4: paddr=000a502c vaddr=3ffbff54 size=02638h (  9784) load[0m
+[0;32mI (309) esp_image: segment 5: paddr=000a766c vaddr=40080000 size=17c70h ( 97392) load[0m
+[0;32mI (359) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (359) boot: Disabling RNG early entropy source...[0m
+[0;32mI (369) cpu_start: Multicore app[0m
+[0;32mI (378) cpu_start: Pro cpu start user code[0m
+[0;32mI (378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (378) app_init: Application information:[0m
+[0;32mI (378) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (383) app_init: App version:      v5.5-dirty[0m
+[0;32mI (387) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (392) app_init: ELF file SHA256:  3123f9a2b...[0m
+[0;32mI (396) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (400) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (404) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (408) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (412) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (418) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (423) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (434) heap_init: At 3FFC6CC8 len 00019338 (100 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (444) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 40097C70 len 00008390 (32 KiB): IRAM[0m
+[0;32mI (457) spi_flash: detected chip: generic[0m
+[0;32mI (459) spi_flash: flash io: dio[0m
+[0;33mW (462) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (475) coexist: coex firmware version: 831ec70[0m
+[0;32mI (479) main_task: Started on CPU0[0m
+[0;32mI (489) main_task: Calling app_main()[0m
+[1;31mE (489) MAIN: START MAIN[0m
+[0;32mI (519) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (519) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (529) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (609) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (939) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (949) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (969) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (969) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (969) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (979) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (979) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (979) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (989) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (989) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (999) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (999) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1009) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1009) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2949) WakeupLatency: Time = 1073492436 us[0m
+[0;32mI (2949) main_task: Returned from app_main()[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (3969) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (3969) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 63
+Status code is 0
+[0;33mW (4979) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (4979) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (5999) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (5999) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (7009) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (7009) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;32mI (7899) GATTS_DEMO: Connected, conn_id 0, remote 7f:69:c1:d1:46:f8[0m
+[0;32mI (8079) GATTS_DEMO: Connection params update, status 0, conn_int 6, latency 0, timeout 500[0m
+[0;32mI (8409) GATTS_DEMO: Connection params update, status 0, conn_int 30, latency 0, timeout 400[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (12029) RTT: RTT = 52685 us[0m
+[0;32mI (12029) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (12029) RTT: RTT = 52685 us[0m
+[0;32mI (12039) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (13039) RTT: RTT = 52685 us[0m
+[0;32mI (13039) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (13039) RTT: RTT = 52685 us[0m
+[0;32mI (13039) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (14069) RTT: RTT = 52685 us[0m
+[0;32mI (14069) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (14069) RTT: RTT = 52685 us[0m
+[0;32mI (14069) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (15079) RTT: RTT = 52685 us[0m
+[0;32mI (15079) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (15079) RTT: RTT = 52685 us[0m
+[0;32mI (15079) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (16109) RTT: RTT = 52685 us[0m
+[0;32mI (16109) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (16109) RTT: RTT = 52685 us[0m
+[0;32mI (16119) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (17119) RTT: RTT = 52685 us[0m
+[0;32mI (17119) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (17119) RTT: RTT = 52685 us[0m
+[0;32mI (17119) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (18149) RTT: RTT = 52685 us[0m
+[0;32mI (18149) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (18149) RTT: RTT = 52685 us[0m
+[0;32mI (18149) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (19159) RTT: RTT = 52685 us[0m
+[0;32mI (19159) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (19159) RTT: RTT = 52685 us[0m
+[0;32mI (19159) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (22189) RTT: RTT = 52685 us[0m
+[0;32mI (22189) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (22189) RTT: RTT = 52685 us[0m
+[0;32mI (22189) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (23199) RTT: RTT = 52685 us[0m
+[0;32mI (23199) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (23199) RTT: RTT = 52685 us[0m
+[0;32mI (23199) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (24229) RTT: RTT = 52685 us[0m
+[0;32mI (24229) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (24229) RTT: RTT = 52685 us[0m
+[0;32mI (24239) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (25239) RTT: RTT = 52685 us[0m
+[0;32mI (25239) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (25239) RTT: RTT = 52685 us[0m
+[0;32mI (25239) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (26269) RTT: RTT = 52685 us[0m
+[0;32mI (26269) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (26269) RTT: RTT = 52685 us[0m
+[0;32mI (26269) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+[0;32mI (26529) GATTS_DEMO: Connection params update, status 0, conn_int 6, latency 0, timeout 500[0m
+[0;32mI (26859) GATTS_DEMO: Connection params update, status 0, conn_int 30, latency 0, timeout 400[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;32mI (27279) RTT: RTT = 52685 us[0m
+[0;32mI (27279) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (27279) RTT: RTT = 52685 us[0m
+[0;32mI (27279) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+[0;33mW (27839) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x13 dev_find 1[0m
+[0;32mI (27839) GATTS_DEMO: Disconnected, remote 7f:69:c1:d1:46:f8, reason 0x13[0m
+Disconnected! Going to sleep...
+Entering light sleep for 30 s
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (28309) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (28309) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (29319) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (29319) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (30339) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (30339) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m

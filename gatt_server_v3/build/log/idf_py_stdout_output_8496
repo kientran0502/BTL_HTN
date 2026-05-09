@@ -1,0 +1,480 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5\tools/idf_monitor.py -p COM10 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Espressif\frameworks\esp-idf-v5.5\projects\gatt_server_v3\build\gatt_server_demos.elf C:\Espressif\frameworks\esp-idf-v5.5\projects\gatt_server_v3\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5\tools\idf.py'
+j����      : DIO
+�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1dbd4h (121812) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002dbfc vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (130) esp_image: segment 2: paddr=0002dc24 vaddr=3ffbdb60 size=023f4h (  9204) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=75054h (479316) map[0m
+[0;32mI (305) esp_image: segment 4: paddr=000a507c vaddr=3ffbff54 size=02638h (  9784) load[0m
+[0;32mI (309) esp_image: segment 5: paddr=000a76bc vaddr=40080000 size=17c70h ( 97392) load[0m
+[0;32mI (359) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (359) boot: Disabling RNG early entropy source...[0m
+[0;32mI (369) cpu_start: Multicore app[0m
+[0;32mI (378) cpu_start: Pro cpu start user code[0m
+[0;32mI (378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (378) app_init: Application information:[0m
+[0;32mI (378) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (383) app_init: App version:      v5.5-dirty[0m
+[0;32mI (387) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (392) app_init: ELF file SHA256:  b8fa66494...[0m
+[0;32mI (396) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (400) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (404) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (408) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (412) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (418) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (423) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (429) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (434) heap_init: At 3FFC6CC8 len 00019338 (100 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (444) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 40097C70 len 00008390 (32 KiB): IRAM[0m
+[0;32mI (457) spi_flash: detected chip: generic[0m
+[0;32mI (459) spi_flash: flash io: dio[0m
+[0;33mW (462) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (475) coexist: coex firmware version: 831ec70[0m
+[0;32mI (479) main_task: Started on CPU0[0m
+[0;32mI (489) main_task: Calling app_main()[0m
+[1;31mE (489) MAIN: START MAIN[0m
+[0;32mI (519) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (519) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (529) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (919) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (929) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (949) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (949) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (949) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (949) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (959) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (959) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (969) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (969) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (979) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (979) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (989) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (989) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2929) WakeupLatency: Time = 1073492436 us[0m
+[0;32mI (2929) main_task: Returned from app_main()[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (3949) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (3949) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (3959) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 32 
+Humidity is 64
+Status code is 0
+[0;33mW (4959) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (4959) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (4959) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (5989) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (5989) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (5999) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (6999) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (6999) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (6999) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (8029) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (8029) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (8039) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (9039) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (9039) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (9039) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (12069) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (12069) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (12079) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (13079) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (13079) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (13079) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (16109) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (16109) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (16119) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (17119) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (17119) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (17119) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (20149) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (20149) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (20159) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (21159) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (21159) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (21159) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (22189) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (22189) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (22199) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (23199) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (23199) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (23199) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (24229) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (24229) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (24239) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (25239) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (25239) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (25239) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (26269) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (26269) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (26279) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (27279) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (27279) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (27279) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (30309) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (30309) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (30319) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (31319) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (31319) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (31319) BT_APPL: Unknown connection ID: 3[0m
+[0;32mI (32039) GATTS_DEMO: Connected, conn_id 0, remote 53:a7:a1:ab:6f:f9[0m
+[0;32mI (32219) GATTS_DEMO: Connection params update, status 0, conn_int 6, latency 0, timeout 500[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;32mI (32349) RTT: RTT = 52685 us[0m
+[0;32mI (32349) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (32359) RTT: RTT = 52685 us[0m
+[0;32mI (32359) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+[0;33mW (32359) BT_HCI: hci cmd send: disconnect: hdl 0x0, rsn:0x13[0m
+[0;32mI (32369) GATTS_DEMO: Disconnected, remote 53:a7:a1:ab:6f:f9, reason 0x16[0m
+Disconnected! Going to sleep...
+[0;33mW (32379) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x16 dev_find 1[0m
+[1;31mE (32379) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 2 s
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (33389) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (33389) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (33389) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (34419) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (34419) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (34429) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (35429) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (35429) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (35429) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (36459) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (36459) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (36469) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (37469) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (37469) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (37469) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (38499) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (38499) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (38509) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (39509) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (39509) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (39509) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (40539) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (40539) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (40549) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (41549) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (41549) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (41549) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (42579) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (42579) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (42589) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (43589) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (43589) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (43589) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (44619) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (44619) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (44629) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (45629) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (45629) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (45629) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (46659) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (46659) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (46669) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (47669) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (47669) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (47669) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (48699) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (48699) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (48709) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (49709) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (49709) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (49709) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (50739) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (50739) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (50749) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (51749) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (51749) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (51749) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (52779) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (52779) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (52789) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (53789) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (53789) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (53789) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (54819) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (54819) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (54829) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (55829) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (55829) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (55829) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (56859) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (56859) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (56869) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (57869) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (57869) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (57869) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (58899) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (58899) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (58909) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (59909) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (59909) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (59909) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (60939) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (60939) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (60949) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (61949) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (61949) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (61949) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (62979) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (62979) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (62989) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 64
+Status code is 0
+[0;33mW (63989) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (63989) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (63989) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (65019) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (65019) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (65029) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (66029) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (66029) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (66029) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (67059) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (67059) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (67069) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (68069) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (68069) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (68069) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (69099) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (69099) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (69109) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (70109) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (70109) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (70109) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (71139) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (71139) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (71149) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (72149) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (72149) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (72149) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (73179) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (73179) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (73189) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (74189) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (74189) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (74189) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (75219) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (75219) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (75229) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (76229) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (76229) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (76229) BT_APPL: Unknown connection ID: 3[0m
+Temperature is 31 
+Humidity is 65
+Status code is 0
+[0;33mW (77259) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[0;33mW (77259) BT_LOG: esp_ble_gatts_send_indicate, The connection not created.[0m
+[1;31mE (77269) BT_APPL: Unknown connection ID: 3[0m

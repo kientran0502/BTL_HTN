@@ -1,0 +1,1533 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5\tools/idf_monitor.py -p COM10 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Espressif\frameworks\esp-idf-v5.5\projects\gatt_server_v3\build\gatt_server_demos.elf C:\Espressif\frameworks\esp-idf-v5.5\projects\gatt_server_v3\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5\tools\idf.py' '-p' 'COM10'
+U
+j����      : DIO
+I (4�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (923) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (933) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (953) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (953) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (953) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (953) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (963) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (963) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (973) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (973) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (983) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (983) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (983) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2923) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2923) main_task: Returned from app_main()[0m
+[0;32mI (5413) GATTS_DEMO: Connected, conn_id 0, remote 7f:18:ef:70:a6:d0[0m
+[0;32mI (5593) GATTS_DEMO: Connection params update, status 0, conn_int 6, latency 0, timeout 500[0m
+[0;32mI (5913) GATTS_DEMO: Connection params update, status 0, conn_int 30, latency 0, timeout 400[0m
+[1;31mE (9303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (9303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (9303) task_wdt: Tasks currently running:[0m
+[1;31mE (9303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (9303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (9303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x4008145C:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (14303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (14303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (14303) task_wdt: Tasks currently running:[0m
+[1;31mE (14303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (14303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (14303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (19303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (19303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (19303) task_wdt: Tasks currently running:[0m
+[1;31mE (19303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (19303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (19303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D9766:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (24303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (24303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (24303) task_wdt: Tasks currently running:[0m
+[1;31mE (24303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (24303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (24303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (29303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (29303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (29303) task_wdt: Tasks currently running:[0m
+[1;31mE (29303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (29303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (29303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (34303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (34303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (34303) task_wdt: Tasks currently running:[0m
+[1;31mE (34303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (34303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (34303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (39303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (39303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (39303) task_wdt: Tasks currently running:[0m
+[1;31mE (39303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (39303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (39303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (44303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (44303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (44303) task_wdt: Tasks currently running:[0m
+[1;31mE (44303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (44303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (44303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (49303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (49303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (49303) task_wdt: Tasks currently running:[0m
+[1;31mE (49303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (49303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (49303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (54303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (54303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (54303) task_wdt: Tasks currently running:[0m
+[1;31mE (54303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (54303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (54303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (59303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (59303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (59303) task_wdt: Tasks currently running:[0m
+[1;31mE (59303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (59303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (59303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (64303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (64303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (64303) task_wdt: Tasks currently running:[0m
+[1;31mE (64303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (64303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (64303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (69303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (69303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (69303) task_wdt: Tasks currently running:[0m
+[1;31mE (69303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (69303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (69303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (74303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (74303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (74303) task_wdt: Tasks currently running:[0m
+[1;31mE (74303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (74303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (74303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (79303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (79303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (79303) task_wdt: Tasks currently running:[0m
+[1;31mE (79303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (79303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (79303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (84303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (84303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (84303) task_wdt: Tasks currently running:[0m
+[1;31mE (84303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (84303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (84303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (89303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (89303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (89303) task_wdt: Tasks currently running:[0m
+[1;31mE (89303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (89303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (89303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (94303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (94303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (94303) task_wdt: Tasks currently running:[0m
+[1;31mE (94303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (94303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (94303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (99303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (99303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (99303) task_wdt: Tasks currently running:[0m
+[1;31mE (99303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (99303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (99303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (104303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (104303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (104303) task_wdt: Tasks currently running:[0m
+[1;31mE (104303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (104303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (104303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (109303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (109303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (109303) task_wdt: Tasks currently running:[0m
+[1;31mE (109303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (109303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (109303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (114303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (114303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (114303) task_wdt: Tasks currently running:[0m
+[1;31mE (114303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (114303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (114303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x4008143D:0x3FFCE1A0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (119303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (119303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (119303) task_wdt: Tasks currently running:[0m
+[1;31mE (119303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (119303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (119303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (124303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (124303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (124303) task_wdt: Tasks currently running:[0m
+[1;31mE (124303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (124303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (124303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (129303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (129303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (129303) task_wdt: Tasks currently running:[0m
+[1;31mE (129303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (129303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (129303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (134303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (134303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (134303) task_wdt: Tasks currently running:[0m
+[1;31mE (134303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (134303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (134303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (139303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (139303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (139303) task_wdt: Tasks currently running:[0m
+[1;31mE (139303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (139303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (139303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (144303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (144303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (144303) task_wdt: Tasks currently running:[0m
+[1;31mE (144303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (144303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (144303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (149303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (149303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (149303) task_wdt: Tasks currently running:[0m
+[1;31mE (149303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (149303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (149303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081435:0x3FFCE1A0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (154303) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (154303) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (154303) task_wdt: Tasks currently running:[0m
+[1;31mE (154303) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (154303) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (154303) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+Temperature is 0 
+Humidity is 0
+Status code is 0
+Light is 0 
+[0;33mW (157953) BT_HCI: hci cmd send: disconnect: hdl 0x0, rsn:0x13[0m
+[0;32mI (157953) RTT: RTT = 52685 us[0m
+[0;32mI (157953) GATTS_DEMO: Confirm receive, status 0, attr_handle 42[0m
+[0;32mI (157953) RTT: RTT = 52685 us[0m
+[0;32mI (157953) GATTS_DEMO: Confirm receive, status 0, attr_handle 45[0m
+[0;32mI (157963) RTT: RTT = 52685 us[0m
+[0;32mI (157963) GATTS_DEMO: Confirm receive, status 0, attr_handle 48[0m
+[0;32mI (157973) GATTS_DEMO: Disconnected, remote 7f:18:ef:70:a6:d0, reason 0x16[0m
+Disconnected! Going to sleep...
+[1;31mE (157983) sleep: Not an RTC IO: GPIO3[0m
+Entering light sleep for 2 s
+[0;33mW (158213) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x16 dev_find 1[0m
+[1;31mE (163933) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (163933) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (163933) task_wdt: Tasks currently running:[0m
+[1;31mE (163933) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (163933) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (163933) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081435:0x3FFCE1A0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (168933) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (168933) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (168933) task_wdt: Tasks currently running:[0m
+[1;31mE (168933) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (168933) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (168933) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40008541:0x3FFCE1A0 0x400D96D9:0x3FFCE1C0 0x400D97A1:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (173933) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (173933) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (173933) task_wdt: Tasks currently running:[0m
+[1;31mE (173933) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (173933) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (173933) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081406:0x3FFCE1A0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (178933) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (178933) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (178933) task_wdt: Tasks currently running:[0m
+[1;31mE (178933) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (178933) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (178933) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40008541:0x3FFCE1A0 0x400D96D9:0x3FFCE1C0 0x400D97A1:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (183933) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (183933) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (183933) task_wdt: Tasks currently running:[0m
+[1;31mE (183933) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (183933) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (183933) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (188933) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (188933) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (188933) task_wdt: Tasks currently running:[0m
+[1;31mE (188933) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (188933) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (188933) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40008541:0x3FFCE1A0 0x400D96D9:0x3FFCE1C0 0x400D97A1:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (193933) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (193933) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (193933) task_wdt: Tasks currently running:[0m
+[1;31mE (193933) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (193933) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (193933) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (198933) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (198933) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (198933) task_wdt: Tasks currently running:[0m
+[1;31mE (198933) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (198933) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (198933) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40008541:0x3FFCE1A0 0x400D96D9:0x3FFCE1C0 0x400D97A1:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (203933) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (203933) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (203933) task_wdt: Tasks currently running:[0m
+[1;31mE (203933) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (203933) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (203933) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081406:0x3FFCE1A0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (208933) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (208933) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (208933) task_wdt: Tasks currently running:[0m
+[1;31mE (208933) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (208933) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (208933) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40008541:0x3FFCE1A0 0x400D96D9:0x3FFCE1C0 0x400D97A1:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (923) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (933) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (953) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (953) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (953) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (953) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (963) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (963) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (973) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (973) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (983) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (983) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (993) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2933) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2933) main_task: Returned from app_main()[0m
+[1;31mE (8923) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (8923) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (8923) task_wdt: Tasks currently running:[0m
+[1;31mE (8923) task_wdt: CPU 0: DHT_task[0m
+[1;31mE (8923) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (8923) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x40113D82:0x3FFBEF70 0x40114198:0x3FFBEF90 0x4008423D:0x3FFBEFC0 0x4008143B:0x3FFCE1A0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[0;32mI (12443) GATTS_DEMO: Connected, conn_id 0, remote 55:0d:d0:ab:4f:a7[0m
+[0;32mI (12623) GATTS_DEMO: Connection params update, status 0, conn_int 6, latency 0, timeout 500[0m
+[0;32mI (12943) GATTS_DEMO: Connection params update, status 0, conn_int 30, latency 0, timeout 400[0m
+[1;31mE (17253) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (17253) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (17253) task_wdt: Tasks currently running:[0m
+[1;31mE (17253) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (17253) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (17253) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D9779:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (22253) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (22253) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (22253) task_wdt: Tasks currently running:[0m
+[1;31mE (22253) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (22253) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (22253) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081435:0x3FFCE1A0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (27253) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (27253) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (27253) task_wdt: Tasks currently running:[0m
+[1;31mE (27253) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (27253) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (27253) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x40081435:0x3FFCE1A0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (32253) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (32253) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (32253) task_wdt: Tasks currently running:[0m
+[1;31mE (32253) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (32253) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (32253) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D958A:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+[1;31mE (37253) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (37253) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (37253) task_wdt: Tasks currently running:[0m
+[1;31mE (37253) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (37253) task_wdt: CPU 1: DHT_task[0m
+[1;31mE (37253) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085656:0x3FFBF5A0 0x4008423D:0x3FFBF5C0 0x400D986A:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (923) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (933) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (953) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (953) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (953) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (953) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (953) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (963) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (963) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (973) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (973) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (983) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (983) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2923) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2923) main_task: Returned from app_main()[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (613) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (943) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (953) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (963) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (973) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (973) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (973) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (973) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (983) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (983) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (993) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (1003) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1003) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1013) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2943) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2943) main_task: Returned from app_main()[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (613) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (973) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (983) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (993) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (993) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (1003) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (1003) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (1013) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (1013) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (1023) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (1023) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (1033) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1033) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1043) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2973) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2973) main_task: Returned from app_main()[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (533) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (613) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (943) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (953) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (973) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (973) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (973) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (973) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (983) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (983) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (993) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (1003) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (1003) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1013) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1013) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2953) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2953) main_task: Returned from app_main()[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (613) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (963) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (973) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (983) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (983) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (983) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (993) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (1003) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (1003) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (1013) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (1013) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (1023) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1023) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1033) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2963) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2963) main_task: Returned from app_main()[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (613) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (963) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (973) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (993) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (993) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (1003) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (1003) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (1013) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (1013) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (1013) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (1023) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1023) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1033) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2963) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2963) main_task: Returned from app_main()[0m
+[0;32mI (3343) GATTS_DEMO: Connected, conn_id 0, remote 55:0d:d0:ab:4f:a7[0m
+[0;32mI (3523) GATTS_DEMO: Connection params update, status 0, conn_int 6, latency 0, timeout 500[0m
+[0;32mI (3853) GATTS_DEMO: Connection params update, status 0, conn_int 30, latency 0, timeout 400[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (533) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (613) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (933) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (943) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (963) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (963) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (963) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (973) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (973) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (973) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (983) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (983) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (993) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1003) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1003) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2943) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2943) main_task: Returned from app_main()[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (913) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (923) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (943) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (943) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (943) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (943) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (953) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (953) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (963) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (963) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (973) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (973) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (983) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (983) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2913) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2913) main_task: Returned from app_main()[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (613) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (963) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (973) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (983) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (993) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (993) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (1003) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (1003) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (1013) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (1013) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (1023) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1023) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1033) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2963) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2963) main_task: Returned from app_main()[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (933) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (943) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (963) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (963) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (963) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (963) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (973) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (973) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (983) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (983) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (993) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (993) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1003) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2933) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2933) main_task: Returned from app_main()[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr  2 2026 21:48:03[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1df2ch (122668) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002df54 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0002df7c vaddr=3ffbdb60 size=0209ch (  8348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=756a4h (480932) map[0m
+[0;32mI (306) esp_image: segment 4: paddr=000a56cc vaddr=3ffbfbfc size=029b0h ( 10672) load[0m
+[0;32mI (310) esp_image: segment 5: paddr=000a8084 vaddr=40080000 size=194f0h (103664) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (363) boot: Disabling RNG early entropy source...[0m
+[0;32mI (374) cpu_start: Multicore app[0m
+[0;32mI (382) cpu_start: Pro cpu start user code[0m
+[0;32mI (382) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (382) app_init: Application information:[0m
+[0;32mI (382) app_init: Project name:     gatt_server_demos[0m
+[0;32mI (387) app_init: App version:      v5.5-dirty[0m
+[0;32mI (391) app_init: Compile time:     Apr  2 2026 21:47:19[0m
+[0;32mI (396) app_init: ELF file SHA256:  1f0b349b5...[0m
+[0;32mI (401) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (405) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (413) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (417) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (423) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (428) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (433) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (438) heap_init: At 3FFC6D08 len 000192F8 (100 KiB): DRAM[0m
+[0;32mI (443) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (454) heap_init: At 400994F0 len 00006B10 (26 KiB): IRAM[0m
+[0;32mI (461) spi_flash: detected chip: generic[0m
+[0;32mI (463) spi_flash: flash io: dio[0m
+[0;33mW (466) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (479) coexist: coex firmware version: 831ec70[0m
+[0;32mI (483) main_task: Started on CPU0[0m
+[0;32mI (493) main_task: Calling app_main()[0m
+[1;31mE (493) MAIN: START MAIN[0m
+[0;32mI (523) BTDM_INIT: BT controller compile version [b992c7d][0m
+[0;32mI (523) BTDM_INIT: Bluetooth MAC: b0:b2:1c:a8:84:46[0m
+[0;32mI (533) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (613) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (963) GATTS_DEMO: GATT server register, status 0, app_id 0, gatts_if 3[0m
+[0;32mI (973) GATTS_DEMO: Service create, handle 40[0m
+[0;32mI (983) GATTS_DEMO: Advertising start successfully[0m
+[0;32mI (983) GATTS_DEMO: Service start, status 0, service_handle 40[0m
+[0;32mI (983) GATTS_DEMO: ADD_CHAR_EVT, idx=0, attr_handle=42[0m
+[0;32mI (993) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=0 handle=43[0m
+[1;31mE (993) GATTS_DEMO: esp_ble_gatts_add_char HUMIDITY [0m
+[0;32mI (1003) GATTS_DEMO: ADD_CHAR_EVT, idx=1, attr_handle=45[0m
+[1;31mE (1003) GATTS_DEMO: ADD_CHAR_EVT HUMIDITY [0m
+[0;32mI (1013) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=1 handle=46[0m
+[1;31mE (1013) GATTS_DEMO: esp_ble_gatts_add_char LIGHT [0m
+[0;32mI (1023) GATTS_DEMO: ADD_CHAR_EVT, idx=2, attr_handle=48[0m
+[1;31mE (1023) GATTS_DEMO: ADD_CHAR_EVT LIGHT [0m
+[0;32mI (1023) GATTS_DEMO: ADD_CHAR_DESCR_EVT idx=2 handle=49[0m
+[0;32mI (2963) WakeupLatency: Time = 1073492500 us[0m
+[0;32mI (2963) main_task: Returned from app_main()[0m
+[1;31mE (8963) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (8963) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (8963) task_wdt: Tasks currently running:[0m
+[1;31mE (8963) task_wdt: CPU 0: DHT_task[0m
+[1;31mE (8963) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (8963) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x40113D82:0x3FFBEF70 0x40114198:0x3FFBEF90 0x4008423D:0x3FFBEFC0 0x4008142B:0x3FFCE1A0 0x40081453:0x3FFCE1C0 0x400D9757:0x3FFCE1E0 0x400D958D:0x3FFCE220 0x40091141:0x3FFCE2B0
+

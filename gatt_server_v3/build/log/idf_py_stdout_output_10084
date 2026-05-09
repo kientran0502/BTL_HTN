@@ -1,0 +1,30 @@
+Command: ninja all
+[1/9] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Espressif\frameworks\esp-idf-v5.5\projects\gatt_server_v3\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 C:/Espressif/frameworks/esp-idf-v5.5/projects/gatt_server_v3/build/bootloader/bootloader.bin"
+Bootloader binary size 0x6680 bytes. 0x980 bytes (8%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/gatts_demo.c.obj
+C:/Espressif/frameworks/esp-idf-v5.5/projects/gatt_server_v3/main/gatts_demo.c:197:16: warning: 'temp_format' defined but not used [-Wunused-variable]
+  197 | static uint8_t temp_format[] = {
+      |                ^~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5/projects/gatt_server_v3/main/gatts_demo.c:68:25: warning: 'gatts_demo_char1_val' defined but not used [-Wunused-variable]
+   68 | static esp_attr_value_t gatts_demo_char1_val =
+      |                         ^~~~~~~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5/projects/gatt_server_v3/main/gatts_demo.c:66:29: warning: 'a_property' defined but not used [-Wunused-variable]
+   66 | static esp_gatt_char_prop_t a_property = 0;
+      |                             ^~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5/projects/gatt_server_v3/main/gatts_demo.c:62:16: warning: 'char_value_read' defined but not used [-Wunused-variable]
+   62 | static uint8_t char_value_read[CONFIG_EXAMPLE_CHAR_READ_DATA_LEN] = {0xDE,0xED,0xBE,0xEF}; // Giá trị gửi cho client khi nó muốn đọc đặc tính (characteristic) của server
+      |                ^~~~~~~~~~~~~~~
+[5/9] Linking C static library esp-idf\main\libmain.a
+[6/9] Generating esp-idf/esp_system/ld/sections.ld
+[7/9] Linking CXX executable gatt_server_demos.elf
+[8/9] Generating binary image from built executable
+esptool.py v4.9.1
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated C:/Espressif/frameworks/esp-idf-v5.5/projects/gatt_server_v3/build/gatt_server_demos.bin
+[9/9] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Espressif\frameworks\esp-idf-v5.5\projects\gatt_server_v3\build\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Espressif/frameworks/esp-idf-v5.5/projects/gatt_server_v3/build/partition_table/partition-table.bin C:/Espressif/frameworks/esp-idf-v5.5/projects/gatt_server_v3/build/gatt_server_demos.bin"
+gatt_server_demos.bin binary size 0xb1540 bytes. Smallest app partition is 0x100000 bytes. 0x4eac0 bytes (31%) free.
